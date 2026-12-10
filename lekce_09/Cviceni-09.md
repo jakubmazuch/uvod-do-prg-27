@@ -1,4 +1,4 @@
-# Předběžný plán cvičení 9 (10. 12. 2026) – Objektově orientované programování I
+# Cvičení 9 (10. 12. 2026) – Objektově orientované programování I
 
 ## 1. Bod v rovině
 
