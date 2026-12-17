@@ -1,6 +1,30 @@
-# Předběžný plán cvičení 10 (17. 12. 2026) – Objektově orientované programování II
+# Plán cvičení 10 (17. 12. 2026) – Objektově orientované programování II
 
-## 1. Obecný senzor
+## 1. Meteorologické měření
+
+Vytvořte třídu `Mereni`, která bude reprezentovat jedno meteorologické měření.
+
+### Atributy objektu
+
+- `stanice` – název měřicí stanice;
+- `teplota` – teplota ve stupních Celsia;
+- `srazky` – množství srážek v milimetrech.
+
+### Metody
+
+- `popis()` vrátí všechny údaje o měření v čitelné podobě;
+- `je_mraz()` vrátí `True`, pokud je teplota nižší než `0 °C`;
+- `je_destivy_den()` vrátí `True`, pokud jsou srážky větší než `0 mm`;
+- `zmen_teplotu(nova_teplota)` nastaví novou hodnotu teploty.
+
+Vytvořte seznam alespoň pěti objektů třídy `Mereni`. Pomocí cyklu:
+
+1. vypište popis všech měření;
+2. vypište pouze měření s teplotou pod bodem mrazu;
+3. vypočítejte průměrnou teplotu;
+4. určete celkový úhrn srážek.
+
+## 2. Obecný senzor
 
 Vytvořte základní třídu `Senzor`.
 
@@ -17,7 +41,7 @@ Vytvořte základní třídu `Senzor`.
 
 Hodnotu ukládejte do atributu `_hodnota`. Pro její čtení vytvořte vlastnost `hodnota` pomocí dekorátoru `@property`. Metoda `aktualizuj()` musí ověřit, že nová hodnota je číslo; v opačném případě vyvolá výjimku `TypeError`.
 
-## 2. Specializované senzory
+## 3. Specializované senzory
 
 Pomocí dědičnosti vytvořte dvě třídy odvozené ze třídy `Senzor`.
 
@@ -35,7 +59,7 @@ Pomocí dědičnosti vytvořte dvě třídy odvozené ze třídy `Senzor`.
 
 Vytvořte alespoň dva objekty každého typu a ověřte jejich metody včetně neplatných vstupů.
 
-## 3. Polymorfní zpracování senzorů
+## 4. Polymorfní zpracování senzorů
 
 Vložte objekty tříd `TeplotniSenzor` a `Srazkomer` do jednoho seznamu. Pomocí jediného cyklu zavolejte u každého objektu metodu `info()`.
 
@@ -48,7 +72,7 @@ Následně:
 3. určete počet srážkoměrů;
 4. pomocí vlastnosti `hodnota` vypište pouze senzory, jejichž hodnota je větší než nula.
 
-## 4. Meteorologická stanice – kompozice
+## 5. Meteorologická stanice – kompozice
 
 Vytvořte třídu `MeteorologickaStanice`, která bude obsahovat:
 
@@ -66,7 +90,7 @@ Metoda `pridej_senzor()` musí ověřit, že předaný objekt je instancí tří
 
 Vytvořte jednu stanici, přidejte do ní alespoň čtyři různé senzory a vyzkoušejte všechny metody.
 
-## 5. Rozšíření – textový report
+## 6. Rozšíření – textový report
 
 Přidejte třídě `MeteorologickaStanice` metodu `uloz_report(nazev_souboru)`. Metoda uloží aktuální stav stanice do textového souboru.
 

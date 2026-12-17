@@ -32,31 +32,7 @@ Vytvořte třídu `Obdelnik`, která bude uchovávat délky dvou stran obdélní
 
 Vytvořte několik objektů s různými rozměry a ověřte správnost všech metod. Ověřte také reakci programu na neplatné rozměry.
 
-## 3. Meteorologické měření
-
-Vytvořte třídu `Mereni`, která bude reprezentovat jedno meteorologické měření.
-
-### Atributy objektu
-
-- `stanice` – název měřicí stanice;
-- `teplota` – teplota ve stupních Celsia;
-- `srazky` – množství srážek v milimetrech.
-
-### Metody
-
-- `popis()` vrátí všechny údaje o měření v čitelné podobě;
-- `je_mraz()` vrátí `True`, pokud je teplota nižší než `0 °C`;
-- `je_destivy_den()` vrátí `True`, pokud jsou srážky větší než `0 mm`;
-- `zmen_teplotu(nova_teplota)` nastaví novou hodnotu teploty.
-
-Vytvořte seznam alespoň pěti objektů třídy `Mereni`. Pomocí cyklu:
-
-1. vypište popis všech měření;
-2. vypište pouze měření s teplotou pod bodem mrazu;
-3. vypočítejte průměrnou teplotu;
-4. určete celkový úhrn srážek.
-
-## 4. Rozšíření – evidence měření
+## 3. Rozšíření – evidence měření (domácí cvičení)
 
 Rozšiřte třídu `Mereni` o atribut `datum`. Přidejte metodu `do_csv()`, která vrátí data objektu jako jeden řádek vhodný k uložení do souboru CSV.
 
